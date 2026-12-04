@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mcinstall.pl/sitemap.xml
